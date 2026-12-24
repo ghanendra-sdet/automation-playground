@@ -125,7 +125,7 @@ $ npx playwright test   # no --reporter override, uses the real config
 1 flaky, 23 passed (25.1s)
 
 $ ls -la test-results/junit.xml
--rw-r--r-- 1 you staff 4561 ... test-results/junit.xml
+-rw-r--r-- 1 user staff 4561 ... test-results/junit.xml
 
 $ head -c 300 test-results/junit.xml
 <testsuites id="" name="" tests="24" failures="0" skipped="0" errors="0" time="25.067414">
