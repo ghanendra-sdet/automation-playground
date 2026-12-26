@@ -5,3 +5,15 @@ test-results/
 .DS_Store
 *.log
 .claude/
+
+# AI agent files: kept local only, never part of this public repo
+CLAUDE.md
+GEMINI.md
+AGENTS.md
+AGENTS.override.md
+.agents/
+.gemini/
+.codex/
+.universal-ai/
+.github/copilot-instructions.md
+.work/
