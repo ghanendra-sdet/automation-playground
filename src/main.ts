@@ -1026,7 +1026,7 @@ class ShadowElement extends HTMLElement {
     btn.setAttribute('data-testid', 'shadow-btn-submit');
     btn.textContent = 'Submit Shadow Key';
     btn.style.marginTop = '1rem';
-    btn.style.background = '#a855f7';
+    btn.style.background = '#7e22ce';
     btn.style.color = '#fff';
     btn.style.border = 'none';
     btn.style.padding = '0.5rem 1rem';
